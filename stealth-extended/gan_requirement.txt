@@ -1,0 +1,20 @@
+# To install all requirements, run:
+# pip install -r requirements.txt
+#
+# To generate packets, you can either:
+# 1. Use custom options (example):
+#    python generator.py --epochs 500 --batch_size 32 --n 200 --output_dir my_packets --types benign adversarial --force_retrain --version_tag test1
+# 2. Use the standard/default command (generates all three types with default settings):
+#    python generator.py
+
+numpy
+pandas
+scikit-learn
+tensorflow
+matplotlib
+joblib
+shap
+lime
+seaborn
+requests
+thundersvm 
